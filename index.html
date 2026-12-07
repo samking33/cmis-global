@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 
+    - primary meta tags
+  -->
+  <title>CMIS Inc.</title>
+  <meta name="title" content="CMIS">
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="icon" href="./favicon.ico" type="image/x-icon">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - preload images
+  -->
+  <link rel="preload" as="image" href="./assets/images/hero-bg.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slide-1.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slide-2.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slide-3.jpg">
+
+</head>
+
+<body>
+
+  <!--#HEADER-->
+  <header class="header" data-header>
+    <div class="container">
+
+      <a href="#" class="logo">
+        <img src="./assets/images/cmis-logo.png" width="250" height="100" alt="CMIS home" class="logo-light">
+        <img src="./assets/images/cmis-logo.png" width="250" height="100" alt="CMIS home" class="logo-dark">
+      </a>
+
+
+        
+      <nav class="navbar" data-navbar>
+        <div class="navbar-top">
+          <a href="#" class="logo">
+            <img src="./assets/images/cmis-logo.png" width="250" height="100" alt="CMIS home">
+          </a>
+
+          <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+
+
+        <ul class="navbar-list">
+          <li>
+            <a href="#" class="navbar-link">Home</a>
+          </li>
+          <li>
+            <a href="#why-choose-us" class="navbar-link">About Us</a>
+          </li>
+          <li>
+            <a href="#our-solutions" class="navbar-link">Services</a>
+          </li>
+          <li>
+            <a href="#our-technologies" class="navbar-link">Technologies</a>
+          </li>
+          <li>
+            <a href="#testimonials" class="navbar-link">Testimonials</a>
+          </li>
+          <li>
+            <a href="#careers" class="navbar-link">Careers</a>
+          </li>
+          <li>
+            <a href="#training" class="navbar-link">Trainings</a>
+          </li>
+        </ul>
+
+        <div class="wrapper">
+          <a href="mailto:hr@cmis-global.com" class="contact-link">hr@cmis-global.com</a>
+
+          <a href="tel:7323254797" class="contact-link">+1 (732)-325-4797</a>
+        </div>
+
+      </nav>
+      <a href="./contact-us.html" class="btn btn-primary">Contact Us</a>
+
+      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+        <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+      </button>
+
+      <div class="overlay" data-nav-toggler data-overlay></div>
+    </div>
+  </header>
+
+  <!-- <main>
+    <article> -->
+
+  <!--#ABOUT US-->
+      <section id = "about-us" class="section hero has-bg-image" aria-label="home"
+        style="background-image: url('./assets/images/hero-bg.jpg')">
+        <div class="container">
+
+          <div class="hero-content">
+            <h1 class="h1 hero-title">Professional Software Consulting Firm</h1>
+            <p class="hero-text">
+              CMIS Inc. (Computer Management Information Solutions) is an E-Verified USA based IT staffing and consulting company 
+              that provides highly skilled and experienced software engineers to deliver project success for clients around the world.
+            </p>
+            <ul class="feature-list">
+              <li>
+                <div class="feature-card">
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+                  <span class="hero-bullets">
+                    Our customers are at the heart of our organization.
+                  </span>
+                </div>
+              </li>
+
+              <li>
+                <div class="feature-card">
+
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+                  <span class="hero-bullets">
+                    We are your partners in success.
+                  </span>
+
+                </div>
+              </li>
+
+              <li>
+                <div class="feature-card">
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+                  <span class="hero-bullets">
+                    Augment your staff with professional IT talent.
+                  </span>
+                </div>
+              </li>
+
+              <li>
+                <div class="feature-card">
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+                  <span class="hero-bullets">
+                    Step in at any stage of the project life cycle.
+                  </span>
+                </div>
+              </li>
+
+            </ul>
+            <div class="btn-wrapper">
+              <a href="#why-choose-us" class="btn btn-primary">Explore Now</a>
+              <a href="mailto:hr@cmis-global.com" class="btn btn-outline">Email Us</a>
+            </div>
+          </div>
+
+          <div class="hero-slider" data-slider>
+            <div class="slider-inner">
+              <ul class="slider-container" data-slider-container>
+
+                <li class="slider-item">
+                  <figure class="img-holder" style="--width: 575; --height: 550;">
+                    <img src="./assets/images/it-team-1.jpg" width="575" height="550" alt="" class="img-cover">
+                  </figure>
+                </li>
+
+                <li class="slider-item">
+                    <figure class="img-holder" style="--width: 575; --height: 550;">
+                      <img src="./assets/images/it-team-2.jpg" width="575" height="550" alt="hero banner"
+                        class="img-cover">
+                    </figure>
+                </li>
+
+                <li class="slider-item">
+                  <figure class="img-holder" style="--width: 575; --height: 550;">
+                    <img src="./assets/images/it-team-3.jpg" width="575" height="550" alt="" class="img-cover">
+                  </figure>
+                </li>
+              </ul>
+            </div>
+
+            <button class="slider-btn prev" aria-label="slide to previous" data-slider-prev>
+              <ion-icon name="arrow-back"></ion-icon>
+            </button>
+            <button class="slider-btn next" aria-label="slide to next" data-slider-next>
+              <ion-icon name="arrow-forward"></ion-icon>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!--#WHY CHOOSE US-->
+      <section class="section feature" aria-labelledby="feature-label">
+        <div id="why-choose-us" class="container">
+
+          <figure class="feature-banner">
+            <img src="./assets/images/feature-banner.png" width="300" height="400" loading="lazy" alt="feature banner"
+              class="w-100">
+          </figure>
+
+          <div class="feature-content">
+            <p class="section-subtitle" id="feautre-label">WHY CHOOSE US?</p>
+            <h2 class="h2 section-title">
+              If you're a company looking to hire experienced Software Engineers or an individual looking for job opportunities:
+              CMIS Inc. is the perfect one-stop solution!
+            </h2>
+
+            <p class="section-text">
+              CMIS: Computer Management Information Solutions Inc., was incorporated in New Jersey, USA in 2006. Since then we 
+              have worked with various clients in the US and India. <br>
+              <br>
+              Choose us, if you are:
+            </p>
+
+            <ul class="feature-list">
+              <li>
+                <div class="feature-card">
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+                  <span class="span">
+                    An IT company looking to hire Professional Software Engineers.
+                    We provide H1-B filing for the employee.
+                  </span>
+                </div>
+              </li>
+
+              <li>
+                <div class="feature-card">
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+                  <span class="span">
+                    An experienced Software Engineer looking to find consulting roles.
+                  </span>
+                </div>
+              </li>
+            </ul>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- #SEPARATOR -->
+      <section class="stats" aria-label="our stats">
+        <div class="container">
+          <ul class="stats-card has-bg-image" style="background-image: url('./assets/images/stats-bg.jpg')">
+          </ul>
+        </div>
+      </section>
+
+      <!--#WHAT WE DO-->
+      <section class="section service" aria-labelledby="service-label">
+        <div id = "our-solutions" class="container">
+          <p class="section-subtitle" id="service-label">What We Do?</p>
+          <h2 class="h2 section-title">
+            We offer Project Management and Development resources for your mission critical IT projects.
+          </h2>
+          <ul class="grid-list">
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <ion-icon name="body-outline" aria-hidden="true"></ion-icon>
+                </div>
+                <h3 class="h4 card-title">Product Management</h3>
+                <p class="card-text">
+                  We have staffed skilled Product Managers and Business Analysts with years of professional work experience.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <ion-icon name="terminal-outline" aria-hidden="true"></ion-icon>
+                </div>
+                <h3 class="h4 card-title">Software Development</h3>
+                <p class="card-text">
+                  We have staffed skilled Software Developers with expertise in fields of Java, Mendix and Salesforce.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <ion-icon name="build-outline" aria-hidden="true"></ion-icon>
+                </div>
+                <h3 class="h4 card-title">Software Testing</h3>
+                <p class="card-text">
+                  We have staffed skilled Software Testers with expertise in manual and automation testing.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <ion-icon name="cellular-outline" aria-hidden="true"></ion-icon>
+                </div>
+                <h3 class="h4 card-title">Data Engineering</h3>
+                <p class="card-text">
+                  We have staffed Data Engineers with expertice in Big Data Analytics, Hadoop and Power BI.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <ion-icon name="grid-outline" aria-hidden="true"></ion-icon>
+                </div>
+                <h3 class="h4 card-title">Mendix Development</h3>
+                <p class="card-text">
+                  We have staffed Certified Software Developers with expertice in Mendix Low Code Development.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <ion-icon name="pie-chart-outline" aria-hidden="true"></ion-icon>
+                </div>
+                <h3 class="h4 card-title">ERP</h3>
+                <p class="card-text">
+                  We have staffed Software Engineers with expertice in SAP, ABAP, CRM and Enterprise Portals.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <ion-icon name="analytics-outline" aria-hidden="true"></ion-icon>
+                </div>
+                <h3 class="h4 card-title">Data Science</h3>
+                <p class="card-text">
+                  We have staffed Data Scientists with expertice in Machine Learning and Artificial Intelligence.
+                </p>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+                <div class="card-icon">
+                  <ion-icon name="cloud-outline" aria-hidden="true"></ion-icon>
+                </div>
+                <h3 class="h4 card-title">Cloud Computing</h3>
+                <p class="card-text">
+                  We have staffed Certified Cloud Engineers with expertice in AWS, Google Cloud Platform and Azure Cloud.
+                </p>
+              </div>
+            </li>
+
+          </ul>
+        </div>
+      </section>
+
+      <!--#OUR TECHNOLOGIES-->
+      <section class="about" aria-labelledby="about-label">
+        <div id="our-technologies" class="container">
+
+          <figure class="about-banner">
+            <img src="./assets/images/about-banner.png" width="800" height="580" loading="lazy" alt="about banner"
+              class="w-100">
+          </figure>
+
+          <div class="about-content">
+            <p class="section-subtitle" id="about-label">OUR SOLUTIONS</p>
+            <h2 class="h2 section-title">
+              We have outsourced professional Software Engineers to our clients in the following technologies:
+            </h2>
+            <ul>
+              <li class="about-item">
+                <div class="accordion-card" data-accordion>
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <spna class="span h5">Java Development</spna>
+                    </button>
+                  </h3>
+                  <p class="accordion-content">
+                    Java Development with experience in Spring, Spring Boot, Hibernate and other frameworks
+                  </p>
+                </div>
+              </li>
+
+              <li class="about-item">
+                <div class="accordion-card" data-accordion>
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <spna class="span h5">Mendix Low Code Development</spna>
+                    </button>
+                  </h3>
+                  <p class="accordion-content">
+                    Mendix is an industry-leading low-code application development platform, providing rapid development of sophisticated applications.
+                    Our resources are certified Mendix Rapid, Intermediate and Advanced Developers.
+                  </p>
+                </div>
+              </li>
+
+              <li class="about-item">
+                <div class="accordion-card" data-accordion>
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <spna class="span h5">Salesforce Development</spna>
+                    </button>
+                  </h3>
+                  <p class="accordion-content">
+                    Salesforce is the world's largest CRM platform. Our resources are certified Salesforce Admins, Platform App Builders, Platform Developers.
+                    Professional development experience writing Apex classes, triggers and test classes.
+                  </p>
+                </div>
+              </li>
+
+              <li class="about-item">
+                <div class="accordion-card" data-accordion>
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <spna class="span h5">Business Analytics</spna>
+                    </button>
+                  </h3>
+                  <p class="accordion-content">
+                    Business Analysts are experienced in Data management, data visualization, predictive modeling, 
+                    data mining, forecasting simulation, and optimization are some of the tools used to create insights from data.
+                  </p>
+                </div>
+              </li>
+
+              <li class="about-item">
+                <div class="accordion-card" data-accordion>
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <spna class="span h5">Data Analytics</spna>
+                    </button>
+                  </h3>
+                  <p class="accordion-content">
+                    A data analyst reviews data to identify key insights into a business's customers 
+                    and ways the data can be used to solve problems.
+                  </p>
+                </div>
+              </li>
+
+              <li class="about-item">
+                <div class="accordion-card" data-accordion>
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <spna class="span h5">Data Science</spna>
+                    </button>
+                  </h3>
+                  <p class="accordion-content">
+                    Data scientists develop algorithms and models to support programs for machine learning.
+                    They use machine learning to classify or categorize data or to make predictions related to the models.
+                    A data scientist should pocess Python programming skills and good mathematical and statistical knowledge.
+                  </p>
+                </div>
+              </li>
+
+              <li class="about-item">
+                <div class="accordion-card" data-accordion>
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <spna class="span h5">Software Testing</spna>
+                    </button>
+                  </h3>
+                  <p class="accordion-content">
+                    Software Testers have the ability to find bugs by using manual and automated testing techniques in different environments by performing 
+                    Requirement analysis, Test planning, Test case development, Test environment setup, Test execution, and Test reporting
+                  </p>
+                </div>
+              </li>
+            </ul>
+
+          </div>
+        </div>
+      </section>
+
+<!-- #SEPARATOR -->
+      <section class="stats" aria-label="our stats">
+        <div class="container">
+          <ul class="stats-card has-bg-image" style="background-image: url('./assets/images/stats-bg.jpg')">
+          </ul>
+        </div>
+      </section>
+
+<!--#TESTIMONIALS-->
+<section class="section project" aria-labelledby="project-label">
+  <div class="container">
+    <p id="testimonials" class="section-subtitle" id="project-label">TESTIMONIALS</p>
+    <h2 class="h2 section-title">
+      Check out some of the latest testimonals we received on our Developers
+    </h2>
+      <div class="testimonial-grid">
+
+        <div class="testimonial-container">
+          <div class="testimonial-avatar">
+            <img src="assets/images/default-avatar-4.png" alt="User Avatar">
+          </div>
+          <div class="testimonial-text">
+            <p class="testimonial-name">Client Solutions Architect</p>
+            <!-- <p class="testimonial-role">Solutions Architect</p> -->
+    <p>"Thank you for all your amazing contributions! 
+      You worked on several complicated and impactful features and were a fantastic team player from day one. 
+      You led support for all ongoing deployments, spearheaded new development, and managed to seamlessly resolve any issues. 
+      At the same time, you continued learning, innovating, and making a strong impact on the team.
+      We appreciate all the stellar work you've done on the product!"</p>
+          </div>
+        </div>
+        <!-- Testimonial containers... -->
+        <div class="testimonial-container">
+          <div class="testimonial-avatar">
+            <img src="assets/images/default-female-avatar-2.avif" alt="User Avatar">
+          </div>
+          <div class="testimonial-text">
+            <p class="testimonial-name">Client Manager</p>
+            <!-- <p class="testimonial-role">Client Manager</p> -->
+            <p>"It has been an absolute pleasure having you on this team. 
+              You are an integral part of our launch, and we couldn't have done it without you. 
+              Your work ethic and attention to detail ensures our product quality, and I knew I could count on you to chase a bug down or spot a loophole in the UI.
+              I wish you the best on your future endeavors."</p>
+          </div>
+        </div>
+        <!-- Testimonial containers... -->
+        <div class="testimonial-container">
+          <div class="testimonial-avatar">
+            <img src= "assets/images/default-icon-3.webp" alt="User Avatar">
+          </div>
+          <div class="testimonial-text">
+            <p class="testimonial-name">Client Product Owner</p>
+            <!-- <p class="testimonial-role">Product Owner</p> -->
+    <p>"It is hard to express how much you've done for our product and how much you will be missed on our team.
+      Words cannot express the gratitude I feel for the work you've done, the times you've responded to my random questions, and the late night or early morning pushes to satisfy case team demands.
+      You are a great developer, but most importantly a better person. 
+      Good luck on the next project!"</p>
+          </div>
+        </div>
+      </div>
+</section>
+
+<!-- #SEPARATOR -->
+<section class="stats" aria-label="our stats">
+  <div class="container">
+    <ul class="stats-card has-bg-image" style="background-image: url('./assets/images/stats-bg.jpg')">
+    </ul>
+  </div>
+</section>
+
+<!--#careers-->
+<section class="about" aria-labelledby="about-label">
+  <div id="careers" class="container">
+
+    <figure class="about-banner">
+      <img src="./assets/images/career.jpg" width="800" height="580" loading="lazy" alt="about banner"
+        class="w-100">
+    </figure>
+
+    <div class="about-content">
+      <p class="section-subtitle" id="about-label">Careers</p>
+      <h2 class="h2 section-title">
+        Build Your Career at cmis-global
+      </h2>
+      <h3>Exciting Career Opportunities</h3>
+        <p>Work on interesting projects with world-class companies using the latest technologies. Pursue your career in a growing and rewarding environment while working alongside a great group of professionals.</p>
+        
+        <p>Receive generous compensation and work benefits. All you need to do is be prepared to contribute to a dynamically growing company, and all the above can be yours.</p>
+        
+        <h2>Are you the right fit?</h2>
+        <p>If you can describe yourself as:</p>
+        <ul>
+            <li class="highlight">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                </div>
+                <span>
+                  Excited about building an organization, not just a job.
+                </span>
+              </div>
+              </li>
+            <li class="highlight">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                </div>
+                <span>
+                  Eager to play an important role in a growing company where new opportunities arise frequently.
+                </span>
+              </div>
+              </li>
+            <li class="highlight">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                </div>
+                <span>
+                  Believing that creating and converting opportunities is always more important than simply conforming to a norm.
+                </span>
+              </div>
+              </li>
+        </ul>
+        <a href="/current-openings.html"><span class="section-career-anchor">Check our Current Openings</span></a>
+        <p>Then we would love to hear from you!</p>
+
+    </div>
+  </div>
+</section>
+
+<!--#TRAININGS-->
+      <section class="section project" aria-labelledby="project-label">
+        <div class="container">
+          <p id="training" class="section-subtitle" id="project-label">OUR TRAININGS</p>
+          <h2 class="h2 section-title">
+            Check out some of our certification trainings we offer our employees
+          </h2>
+          <br>
+          <ul class="grid-list">
+            
+            <li>
+              <div class="project-card">
+                <figure class="card-banner img-holder" style="--width: 560; --height: 350;">
+                  <img src="./assets/images/Mendix-logo.jpeg" width="560" height="350" loading="lazy"
+                    alt="Mendix Training Logo" class="img-cover">
+                </figure>
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="https://www.mendix.com/" target="_blank" class="card-title">Mendix Low Code  Development</a>
+                  </h3>
+                  <p class="card-text">
+                    GET MENDIX CERTIFIED: We offer free Mendix Rapid Developer training. Mendix Intermediate Developer and Mendix Advanced Developer
+                    trainings are offered as paid trainings. 
+                  </p>
+                  <ul class="card-meta-list">
+                    <li class="card-meta-item">
+                      <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                      <span class="meta-text">Rapid Developer</span>
+                    </li>
+                    <li class="card-meta-item">
+                      <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                      <span class="meta-text">Intermediate Developer</span>
+                    </li>
+                    <li class="card-meta-item">
+                      <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                      <span class="meta-text">Advanced Developer</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="project-card">
+                <figure class="card-banner img-holder" style="--width: 560; --height: 350;">
+                  <img src="./assets/images/AWS_Logo.jpeg" width="560" height="350" loading="lazy"
+                    alt="Java Training Logo" class="img-cover">
+                </figure>
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="https://www.aws.training/Certification" target="_blank" class="card-title">Amazon Web Services</a>
+                  </h3>
+                  <p class="card-text">
+                    GET AWS CERTIFIED: With the help of our paid trainings we have 
+                    helped many professionals ace their AWS Solutions Architect and Developer Associate exams.
+                  </p>
+                  <ul class="card-meta-list">
+                    <li class="card-meta-item">
+                      <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                      <span class="meta-text">AWS Cloud Practitioner: Foundational</span>
+                    </li>
+                    <li class="card-meta-item">
+                      <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                      <span class="meta-text">AWS Certified Solutions Architect - Associate</span>
+                    </li>
+                    <li class="card-meta-item">
+                      <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                      <span class="meta-text">AWS Certified Developer - Associate</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              </li>
+
+              
+            <li>
+              <div class="project-card">
+                <figure class="card-banner img-holder" style="--width: 560; --height: 350;">
+                  <img src="./assets/images/salesforce-logo.jpeg" width="560" height="350" loading="lazy"
+                    alt="Salesforce Training logo" class="img-cover">
+                </figure>
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="https://trailhead.salesforce.com/en/credentials/administratoroverview/" target="_blank" class="card-title">Salesforce Admin/Developer</a>
+                  </h3>
+                  <p class="card-text">
+                    GET SALESFORCE CERTIFIED: We offer free Salesforce Associate Training. With the help of our paid trainings we have 
+                    helped many professionals ace their Salesforce Administrator, Platform App Builder and Platform Developer - I exams.
+                  </p>
+                  <ul class="card-meta-list">
+                    <li class="card-meta-item">
+                      <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                      <span class="meta-text">Salesforce Administrator</span>
+                    </li>
+                    <li class="card-meta-item">
+                      <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                      <span class="meta-text">Platform App Builder</span>
+                    </li>
+                    <li class="card-meta-item">
+                      <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                      <span class="meta-text">Platform Developer - I</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              </li>
+
+        </div>
+      </section>
+
+<!--#FOOTER MESSAGE-->
+      <section class="cta" aria-label="call to action">
+        <div class="container">
+          <h2 class="h2 section-title">
+            Choose us by utlizing our services and grow your business.
+          </h2>
+          <a href="mailto:hr@cmis-global.com" class="btn btn-primary">Email Us</a>
+        </div>
+      </section>
+    <!-- </article>
+  </main> -->
+
+<!--#FOOTER-->
+
+  <footer class="footer">
+    <div id = "contact-us" class="container grid-list">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <img src="./assets/images/cmis-logo.png" width="250" height="100" alt="home">
+        </a>
+        <p class="footer-text">
+          &copy; 2023 CMIS Inc.<br> <br>
+          Computer Management and Information Solutions Inc. <br>
+          All rights reserved.
+        </p>
+        
+
+      </div>
+      <ul class="footer-list">
+        <li>
+          <p class="h4 footer-list-title">Address</p>
+        </li>
+        <li>
+          <address class="footer-text">
+            397 Ridge Rd, Suite 4,
+            Dayton, New Jersey, USA - 08810
+          </address>
+          <br>
+        </li>
+        <li>
+          <p class="h4 footer-list-title">Contact us</p>
+        </li>
+        <li>
+          <a href="mailto:hr@cmis-global.com" class="footer-link">hr@cmis-global.com</a>
+        </li>
+        <li>
+          <a href="tel:001234567890" class="footer-link">+1 (732)-325-4797</a>
+        </li>
+
+      </ul>
+
+      <ul class="footer-list">
+        <li>
+          <a href="#" class="navbar-link">Home</a>
+        </li>
+        <li>
+          <a href="#why-choose-us" class="navbar-link">About Us</a>
+        </li>
+        <li>
+          <a href="#our-solutions" class="navbar-link">Services</a>
+        </li>
+        <li>
+          <a href="#our-technologies" class="navbar-link">Technologies</a>
+        </li>
+        <li>
+          <a href="#testimonials" class="navbar-link">Testimonials</a>
+        </li>
+        <li>
+          <a href="#careers" class="navbar-link">Careers</a>
+        </li>
+        <li>
+          <a href="#training" class="navbar-link">Trainings</a>
+        </li>
+
+      </ul>
+    </div>
+  </footer>
+
+  <script src="./assets/js/script.js"></script>
+
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>

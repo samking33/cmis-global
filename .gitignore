@@ -1,0 +1,5 @@
+# Leftovers from zipping and from cPanel, not part of the site
+__MACOSX/
+.ftpquota
+.DS_Store
+Thumbs.db

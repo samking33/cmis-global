@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!--
+    - primary meta tags
+  -->
+  <title>Contact Us | CMIS Inc.</title>
+  <meta name="title" content="Contact Us | CMIS">
+  <meta name="description" content="Get in touch with CMIS Inc. (Computer Management and Information Solutions Inc.), Dayton, New Jersey.">
+
+  <!--
+    - favicon
+  -->
+  <link rel="icon" href="./favicon.ico" type="image/x-icon">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preload" as="image" href="./assets/images/hero-bg.jpg">
+
+  <style>
+    .hero {
+      padding-block: 170px 60px;
+      text-align: center;
+    }
+
+    .hero .container { display: block; }
+
+    .contact-section { padding-block: 50px 70px; }
+
+    .contact-section .container {
+      max-width: 720px;
+      margin-inline: auto;
+    }
+
+    .contact-section .section-text { margin-block: 10px 30px; }
+
+    .contact-form {
+      display: grid;
+      gap: 20px;
+    }
+
+    .form-label {
+      display: block;
+      color: var(--charcoal);
+      font-weight: var(--fw-700);
+      margin-block-end: 6px;
+    }
+
+    .form-label .required {
+      display: inline;
+      color: hsl(0, 70%, 45%);
+    }
+
+    .form-field {
+      display: block;
+      width: 100%;
+      font: inherit;
+      color: var(--charcoal);
+      background-color: var(--white);
+      padding: 12px 16px;
+      border: 1px solid var(--light-gray);
+      border-radius: var(--radius-6);
+    }
+
+    textarea.form-field {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .form-field:focus-visible,
+    .form-consent input:focus-visible,
+    .contact-form .btn:focus-visible {
+      outline: 2px solid var(--violet-blue-crayola);
+      outline-offset: 2px;
+    }
+
+    .form-consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: var(--fs-8);
+    }
+
+    .form-consent input {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      margin-block-start: 4px;
+      accent-color: var(--violet-blue-crayola);
+    }
+
+    .form-consent a {
+      display: inline;
+      color: var(--violet-blue-crayola);
+      text-decoration: underline;
+    }
+
+    .contact-form .btn {
+      background-color: var(--violet-blue-crayola);
+      border-color: var(--violet-blue-crayola);
+    }
+
+    .contact-form .btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .form-status:empty { display: none; }
+
+    .form-status {
+      padding: 12px 16px;
+      border-radius: var(--radius-6);
+      background-color: var(--lavender-web);
+      color: var(--charcoal);
+    }
+
+    .form-status.is-error {
+      background-color: hsl(0, 80%, 95%);
+      color: hsl(0, 70%, 35%);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!--#HEADER-->
+  <header class="header" data-header>
+    <div class="container">
+
+      <a href="http://www.cmis-global.com" class="logo">
+        <img src="./assets/images/cmis-logo.png" width="250" height="100" alt="CMIS home" class="logo-light">
+        <img src="./assets/images/cmis-logo.png" width="250" height="100" alt="CMIS home" class="logo-dark">
+      </a>
+
+      <nav class="navbar" data-navbar>
+        <div class="navbar-top">
+          <a href="http://www.cmis-global.com" class="logo">
+            <img src="./assets/images/cmis-logo.png" width="250" height="100" alt="CMIS home">
+          </a>
+
+          <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+
+        <ul class="navbar-list">
+          <li><a href="http://www.cmis-global.com" class="navbar-link">Home</a></li>
+          <li><a href="http://www.cmis-global.com/#why-choose-us" class="navbar-link">About Us</a></li>
+          <li><a href="http://www.cmis-global.com/#our-solutions" class="navbar-link">Services</a></li>
+          <li><a href="http://www.cmis-global.com/#our-technologies" class="navbar-link">Technologies</a></li>
+          <li><a href="http://www.cmis-global.com/#testimonials" class="navbar-link">Testimonials</a></li>
+          <li><a href="http://www.cmis-global.com/#careers" class="navbar-link">Careers</a></li>
+          <li><a href="http://www.cmis-global.com/#training" class="navbar-link">Trainings</a></li>
+        </ul>
+
+        <div class="wrapper">
+          <a href="mailto:hr@cmis-global.com" class="contact-link">hr@cmis-global.com</a>
+
+          <a href="tel:7323254797" class="contact-link">+1 (732)-325-4797</a>
+        </div>
+
+      </nav>
+      <a href="./contact-us.html" class="btn btn-primary" aria-current="page">Contact Us</a>
+
+      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+        <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+      </button>
+
+      <div class="overlay" data-nav-toggler data-overlay></div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section hero has-bg-image" aria-labelledby="contact-title"
+      style="background-image: url('./assets/images/hero-bg.jpg')">
+      <div class="container">
+        <h1 class="h1 hero-title" id="contact-title">Contact Us</h1>
+      </div>
+    </section>
+
+    <section class="section contact-section" aria-label="contact form">
+      <div class="container">
+
+        <p class="section-text">
+          Have a question about our services, trainings or careers? Send us a message and the CMIS team will get back
+          to you.
+        </p>
+
+        <!-- Posts to the CMIS Google Form; field names are that form's entry IDs. -->
+        <form class="contact-form" data-contact-form method="POST"
+          action="https://docs.google.com/forms/d/e/1FAIpQLSdPvXIVaFH19CsI1tOkuJb5UCvVVxDeT6ybBjinRIUMbcq40Q/formResponse">
+
+          <div>
+            <label class="form-label" for="full-name">Full name <span class="required" aria-hidden="true">*</span></label>
+            <input class="form-field" type="text" id="full-name" name="entry.804211745" autocomplete="name"
+              maxlength="100" required>
+          </div>
+
+          <div>
+            <label class="form-label" for="mobile">Mobile</label>
+            <input class="form-field" type="tel" id="mobile" name="entry.129092099" autocomplete="tel"
+              maxlength="20" pattern="[0-9+\(\)\-\s]{7,20}" title="Digits, spaces, +, - and ( ) only">
+          </div>
+
+          <div>
+            <label class="form-label" for="email">Email <span class="required" aria-hidden="true">*</span></label>
+            <input class="form-field" type="email" id="email" name="entry.787444628" autocomplete="email"
+              maxlength="254" required>
+          </div>
+
+          <div>
+            <label class="form-label" for="message">Message</label>
+            <textarea class="form-field" id="message" name="entry.1086564774" maxlength="2000"></textarea>
+          </div>
+
+          <!-- ponytail: not sent; the Google Form has no consent question yet. -->
+          <div class="form-consent">
+            <input type="checkbox" id="sms-consent">
+            <label for="sms-consent">
+              By opting in for text messages, you agree to receive appointment reminders and important updates from
+              Computer Management and Information Solutions Inc. (CMIS) at the number provided. Message frequency
+              varies. Msg &amp; data rates may apply. Reply STOP to unsubscribe. Reply HELP for help. View our
+              <a href="./privacy-policy.html" target="_blank">Privacy Policy</a>
+              and
+              <a href="./terms-conditions.html" target="_blank">Terms &amp; Conditions</a>
+              for more information.
+            </label>
+          </div>
+
+          <button type="submit" class="btn">Send Message</button>
+
+          <p class="form-status" role="status" aria-live="polite" data-form-status></p>
+
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+<!--#FOOTER-->
+
+  <footer class="footer">
+    <div class="container grid-list">
+      <div class="footer-brand">
+        <a href="http://www.cmis-global.com" class="logo">
+          <img src="./assets/images/cmis-logo.png" width="250" height="100" alt="home">
+        </a>
+        <p class="footer-text">
+          &copy; 2023 CMIS Inc.<br> <br>
+          Computer Management and Information Solutions Inc. <br>
+          All rights reserved.
+        </p>
+      </div>
+
+      <ul class="footer-list">
+        <li>
+          <p class="h4 footer-list-title">Address</p>
+        </li>
+        <li>
+          <address class="footer-text">
+            397 Ridge Rd, Suite 4,
+            Dayton, New Jersey, USA - 08810
+          </address>
+          <br>
+        </li>
+        <li>
+          <p class="h4 footer-list-title">Contact us</p>
+        </li>
+        <li>
+          <a href="mailto:hr@cmis-global.com" class="footer-link">hr@cmis-global.com</a>
+        </li>
+        <li>
+          <a href="tel:7323254797" class="footer-link">+1 (732)-325-4797</a>
+        </li>
+      </ul>
+
+      <ul class="footer-list">
+        <li><a href="http://www.cmis-global.com" class="navbar-link">Home</a></li>
+        <li><a href="http://www.cmis-global.com/#why-choose-us" class="navbar-link">About Us</a></li>
+        <li><a href="http://www.cmis-global.com/#our-solutions" class="navbar-link">Services</a></li>
+        <li><a href="http://www.cmis-global.com/#our-technologies" class="navbar-link">Technologies</a></li>
+        <li><a href="http://www.cmis-global.com/#testimonials" class="navbar-link">Testimonials</a></li>
+        <li><a href="http://www.cmis-global.com/#careers" class="navbar-link">Careers</a></li>
+        <li><a href="http://www.cmis-global.com/#training" class="navbar-link">Trainings</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="./assets/js/script.js"></script>
+
+  <script>
+    'use strict';
+
+    const contactForm = document.querySelector("[data-contact-form]");
+    const formStatus = document.querySelector("[data-form-status]");
+    const submitBtn = contactForm.querySelector("button[type='submit']");
+
+    contactForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+      formStatus.classList.remove("is-error");
+      formStatus.textContent = "";
+
+      // ponytail: Google Forms sends no CORS headers, so only network failures are detectable.
+      fetch(contactForm.action, { method: "POST", mode: "no-cors", body: new FormData(contactForm) })
+        .then(function () {
+          contactForm.reset();
+          formStatus.textContent = "Thank you! Your message has been sent. We will get back to you soon.";
+        })
+        .catch(function () {
+          formStatus.classList.add("is-error");
+          formStatus.textContent = "Sorry, your message could not be sent. Please try again or email us at hr@cmis-global.com.";
+        })
+        .finally(function () {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Send Message";
+        });
+    });
+  </script>
+
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
